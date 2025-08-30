@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodSwipe - Discover Your Next Delicious Adventure</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <span class="logo-emoji">🤤</span>
+                    <span class="logo-text">FoodSwipe</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#feedback" class="nav-link">Feedback</a>
+                    <a href="#terms" class="nav-link">Terms</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">What sounds good? 🤤</h1>
+                <p class="hero-subtitle">Swipe right on foods that make your mouth water!</p>
+                <div class="download-buttons">
+                    <button class="btn btn-primary">Download for iOS</button>
+                    <button class="btn btn-secondary">Download for Android</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="feedback-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Help Us Improve! 💡</h2>
+                <p>Got a menu recommendation or feedback? We'd love to hear from you!</p>
+            </div>
+            <form id="feedbackForm" class="feedback-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Feedback Type</label>
+                    <select id="type" name="type" required>
+                        <option value="">Select type...</option>
+                        <option value="menu">Menu Recommendation</option>
+                        <option value="feature">Feature Request</option>
+                        <option value="bug">Bug Report</option>
+                        <option value="other">Other Feedback</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder="Tell us about your food recommendation or feedback..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Feedback</button>
+            </form>
+            <div id="successMessage" class="success-message" style="display: none;">
+                <span class="success-emoji">🎉</span>
+                <p>Thank you for your feedback! We'll review it soon.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Terms of Service Section -->
+    <section id="terms" class="terms-section">
+        <div class="container">
+            <div class="terms-content">
+                <h2>Terms of Service</h2>
+                <p class="last-updated">Last updated: January 2025</p>
+                
+                <div class="terms-text">
+                    <h3>1. Acceptance of Terms</h3>
+                    <p>By downloading, installing, or using the FoodSwipe application ("App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use the App.</p>
+
+                    <h3>2. Description of Service</h3>
+                    <p>FoodSwipe is a food discovery application that helps users find meal inspiration through a swipe-based interface. The App provides food recommendations based on user preferences and allows users to save their favorite meal ideas.</p>
+
+                    <h3>3. User Content</h3>
+                    <p>By submitting feedback, recommendations, or any other content through the App or this website, you grant FoodSwipe a non-exclusive, royalty-free, perpetual license to use, modify, and display such content for the purpose of improving our service.</p>
+
+                    <h3>4. Privacy</h3>
+                    <p>Your use of FoodSwipe is also governed by our Privacy Policy. We collect minimal data necessary to provide our service, including your food preferences and app usage patterns. We do not sell your personal information to third parties.</p>
+
+                    <h3>5. Intellectual Property</h3>
+                    <p>All content in the FoodSwipe app, including images, text, and design elements, is the property of FoodSwipe or its licensors. You may not reproduce, distribute, or create derivative works without explicit permission.</p>
+
+                    <h3>6. Disclaimer of Warranties</h3>
+                    <p>FoodSwipe is provided "as is" without warranties of any kind. We do not guarantee the accuracy of food information or availability at specific restaurants. Users with food allergies should exercise caution and verify ingredients independently.</p>
+
+                    <h3>7. Limitation of Liability</h3>
+                    <p>FoodSwipe shall not be liable for any indirect, incidental, special, or consequential damages arising from your use of the App, including but not limited to decisions made based on food recommendations.</p>
+
+                    <h3>8. User Conduct</h3>
+                    <p>You agree to use FoodSwipe responsibly and not to:</p>
+                    <ul>
+                        <li>Submit false or misleading information</li>
+                        <li>Attempt to reverse engineer or hack the App</li>
+                        <li>Use the App for any illegal purposes</li>
+                        <li>Harass or harm other users</li>
+                    </ul>
+
+                    <h3>9. Modifications to Service</h3>
+                    <p>We reserve the right to modify or discontinue FoodSwipe at any time without notice. We may also update these Terms periodically, and your continued use constitutes acceptance of such changes.</p>
+
+                    <h3>10. Contact Information</h3>
+                    <p>For questions about these Terms or the FoodSwipe service, please contact us through the feedback form above.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 FoodSwipe. Made with 🧡 for food lovers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

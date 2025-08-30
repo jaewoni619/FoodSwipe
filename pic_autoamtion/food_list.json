@@ -1,0 +1,1012 @@
+[
+  {
+    "id": "1",
+    "name": "Affogato",
+    "category": "Dessert"
+  },
+  {
+    "id": "2",
+    "name": "Al Pastor Tacos",
+    "category": "Mexican"
+  },
+  {
+    "id": "3",
+    "name": "Apple Pie",
+    "category": "Dessert"
+  },
+  {
+    "id": "4",
+    "name": "Risotto",
+    "category": "Italian"
+  },
+  {
+    "id": "5",
+    "name": "Roast Beef Sandwich",
+    "category": "Fast Food"
+  },
+  {
+    "id": "6",
+    "name": "Pretzel",
+    "category": "Snack"
+  },
+  {
+    "id": "7",
+    "name": "Avocado Toast",
+    "category": "Breakfast"
+  },
+  {
+    "id": "8",
+    "name": "Acai Bowl",
+    "category": "Healthy"
+  },
+  {
+    "id": "9",
+    "name": "Bagel with Cream Cheese and Lox",
+    "category": "Breakfast"
+  },
+  {
+    "id": "10",
+    "name": "Baja Fish Tacos",
+    "category": "Mexican"
+  },
+  {
+    "id": "11",
+    "name": "Brownie",
+    "category": "Dessert"
+  },
+  {
+    "id": "12",
+    "name": "Barbacoa Burrito",
+    "category": "Mexican"
+  },
+  {
+    "id": "13",
+    "name": "BBQ Ribs",
+    "category": "BBQ"
+  },
+  {
+    "id": "14",
+    "name": "Beef and Broccoli",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "15",
+    "name": "Pho",
+    "category": "Vietnamese"
+  },
+  {
+    "id": "16",
+    "name": "Beef Wellington",
+    "category": "British"
+  },
+  {
+    "id": "17",
+    "name": "Waffles",
+    "category": "Breakfast"
+  },
+  {
+    "id": "18",
+    "name": "Brownie with Ice Cream",
+    "category": "Dessert"
+  },
+  {
+    "id": "19",
+    "name": "Bibimbap",
+    "category": "Korean"
+  },
+  {
+    "id": "20",
+    "name": "Birria Tacos with Consome",
+    "category": "Mexican"
+  },
+  {
+    "id": "21",
+    "name": "Biscuits and Gravy",
+    "category": "Breakfast"
+  },
+  {
+    "id": "22",
+    "name": "Grilled Steak",
+    "category": "American"
+  },
+  {
+    "id": "23",
+    "name": "BLT Sandwich",
+    "category": "American"
+  },
+  {
+    "id": "24",
+    "name": "Boba Milk Tea",
+    "category": "Beverage"
+  },
+  {
+    "id": "25",
+    "name": "Taquitos",
+    "category": "Mexican"
+  },
+  {
+    "id": "26",
+    "name": "Pecan Pie",
+    "category": "Dessert"
+  },
+  {
+    "id": "27",
+    "name": "Breakfast Burrito",
+    "category": "Breakfast"
+  },
+  {
+    "id": "28",
+    "name": "Buffalo Chicken Wings",
+    "category": "American"
+  },
+  {
+    "id": "29",
+    "name": "Bulgogi (Korean Marinated Beef)",
+    "category": "Korean"
+  },
+  {
+    "id": "30",
+    "name": "Bacon Cheese Burger",
+    "category": "Fast Food"
+  },
+  {
+    "id": "31",
+    "name": "Butternut Squash Soup",
+    "category": "Soup"
+  },
+  {
+    "id": "32",
+    "name": "Cacio e Pepe",
+    "category": "Italian"
+  },
+  {
+    "id": "33",
+    "name": "Caesar Salad with Grilled Chicken",
+    "category": "Salad"
+  },
+  {
+    "id": "34",
+    "name": "BBQ Chicken and Bacon Sandwich",
+    "category": "Sandwich"
+  },
+  {
+    "id": "35",
+    "name": "California Roll",
+    "category": "Sushi"
+  },
+  {
+    "id": "36",
+    "name": "Caprese Salad",
+    "category": "Italian"
+  },
+  {
+    "id": "37",
+    "name": "Carne Asada Tacos",
+    "category": "Mexican"
+  },
+  {
+    "id": "38",
+    "name": "Chicago-Style Deep Dish Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "39",
+    "name": "Chicken Sandwich",
+    "category": "Fast Food"
+  },
+  {
+    "id": "40",
+    "name": "Chicken and Waffles",
+    "category": "Southern"
+  },
+  {
+    "id": "41",
+    "name": "Chicken Enchiladas",
+    "category": "Mexican"
+  },
+  {
+    "id": "42",
+    "name": "Chicken Fried Steak",
+    "category": "Southern"
+  },
+  {
+    "id": "43",
+    "name": "Chicken Katsu",
+    "category": "Japanese"
+  },
+  {
+    "id": "44",
+    "name": "Chicken Parmesan",
+    "category": "Italian-American"
+  },
+  {
+    "id": "45",
+    "name": "Chicken Quesadilla",
+    "category": "Mexican"
+  },
+  {
+    "id": "46",
+    "name": "Chicken Shawarma Plate",
+    "category": "Middle Eastern"
+  },
+  {
+    "id": "47",
+    "name": "Chicken Tikka Masala",
+    "category": "Indian"
+  },
+  {
+    "id": "48",
+    "name": "Chili Cheese Dog",
+    "category": "American"
+  },
+  {
+    "id": "49",
+    "name": "Burrito Bowl",
+    "category": "Mexican"
+  },
+  {
+    "id": "50",
+    "name": "Chocolate Chip Cookies",
+    "category": "Dessert"
+  },
+  {
+    "id": "51",
+    "name": "Chocolate Croissant",
+    "category": "Pastry"
+  },
+  {
+    "id": "52",
+    "name": "Chocolate Lava Cake",
+    "category": "Dessert"
+  },
+  {
+    "id": "53",
+    "name": "Chocolate Milkshake",
+    "category": "Dessert"
+  },
+  {
+    "id": "54",
+    "name": "Churros with Chocolate Sauce",
+    "category": "Dessert"
+  },
+  {
+    "id": "55",
+    "name": "Cinnamon Roll",
+    "category": "Dessert"
+  },
+  {
+    "id": "56",
+    "name": "Sushi Platter",
+    "category": "Japanese"
+  },
+  {
+    "id": "57",
+    "name": "Cinnamon Roll Pancakes",
+    "category": "Breakfast"
+  },
+  {
+    "id": "58",
+    "name": "Chicken Cupbop",
+    "category": "Korean"
+  },
+  {
+    "id": "59",
+    "name": "Clam Chowder in a Sourdough Bowl",
+    "category": "Soup"
+  },
+  {
+    "id": "60",
+    "name": "Classic Cheeseburger",
+    "category": "American"
+  },
+  {
+    "id": "61",
+    "name": "Classic Meatloaf",
+    "category": "American"
+  },
+  {
+    "id": "62",
+    "name": "Pancakes",
+    "category": "Breakfast"
+  },
+  {
+    "id": "63",
+    "name": "Classic Pot Roast",
+    "category": "American"
+  },
+  {
+    "id": "64",
+    "name": "Cobb Salad",
+    "category": "Salad"
+  },
+  {
+    "id": "65",
+    "name": "Cold Brew Coffee",
+    "category": "Coffee"
+  },
+  {
+    "id": "66",
+    "name": "Corn Dog",
+    "category": "American"
+  },
+  {
+    "id": "67",
+    "name": "Macaron",
+    "category": "Dessert"
+  },
+  {
+    "id": "68",
+    "name": "Hot Dog",
+    "category": "American"
+  },
+  {
+    "id": "69",
+    "name": "Charcuterie Board",
+    "category": "Appetizer"
+  },
+  {
+    "id": "70",
+    "name": "Crab Rangoon",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "71",
+    "name": "Croque Madame",
+    "category": "French"
+  },
+  {
+    "id": "72",
+    "name": "Creme Brulee",
+    "category": "Dessert"
+  },
+  {
+    "id": "73",
+    "name": "Crab Cakes",
+    "category": "Appetizer"
+  },
+  {
+    "id": "74",
+    "name": "Pop Corn",
+    "category": "Snack"
+  },
+  {
+    "id": "75",
+    "name": "Dan Dan Noodles",
+    "category": "Chinese"
+  },
+  {
+    "id": "76",
+    "name": "Detroit-Style Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "77",
+    "name": "Dim Sum (Shu Mai & Har Gow)",
+    "category": "Chinese"
+  },
+  {
+    "id": "78",
+    "name": "Chicken Tender",
+    "category": "American"
+  },
+  {
+    "id": "79",
+    "name": "Combination Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "80",
+    "name": "Bavarian Cream Donuts",
+    "category": "Dessert"
+  },
+  {
+    "id": "81",
+    "name": "Edamame with Sea Salt",
+    "category": "Appetizer"
+  },
+  {
+    "id": "82",
+    "name": "Egg Drop Soup",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "83",
+    "name": "Shakshuka (Egg In Hell)",
+    "category": "African"
+  },
+  {
+    "id": "84",
+    "name": "Eggs Benedict",
+    "category": "Breakfast"
+  },
+  {
+    "id": "85",
+    "name": "Elote (Mexican Street Corn)",
+    "category": "Mexican"
+  },
+  {
+    "id": "86",
+    "name": "Everything Bagel with Cream Cheese",
+    "category": "Breakfast"
+  },
+  {
+    "id": "87",
+    "name": "Falafel Wrap",
+    "category": "Middle Eastern"
+  },
+  {
+    "id": "88",
+    "name": "Fettuccine Alfredo",
+    "category": "Italian"
+  },
+  {
+    "id": "89",
+    "name": "Fish and Chips",
+    "category": "Seafood"
+  },
+  {
+    "id": "90",
+    "name": "Double Bacon Cheeseburger",
+    "category": "Fast Food"
+  },
+  {
+    "id": "91",
+    "name": "Flan",
+    "category": "Dessert"
+  },
+  {
+    "id": "92",
+    "name": "French Dip Sandwich",
+    "category": "American"
+  },
+  {
+    "id": "93",
+    "name": "French Fries",
+    "category": "Side"
+  },
+  {
+    "id": "94",
+    "name": "Smoked Salmon Croissant",
+    "category": "Sandwich"
+  },
+  {
+    "id": "95",
+    "name": "French Toast",
+    "category": "Breakfast"
+  },
+  {
+    "id": "96",
+    "name": "Fried Calamari",
+    "category": "Appetizer"
+  },
+  {
+    "id": "97",
+    "name": "Fried Clam Strips",
+    "category": "Seafood"
+  },
+  {
+    "id": "98",
+    "name": "Fried Pickles",
+    "category": "Appetizer"
+  },
+  {
+    "id": "99",
+    "name": "General Tso's Chicken",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "100",
+    "name": "German Chocolate Cake",
+    "category": "Dessert"
+  },
+  {
+    "id": "101",
+    "name": "Assorted Dozen",
+    "category": "Dessert"
+  },
+  {
+    "id": "102",
+    "name": "Gnocchi with Pesto",
+    "category": "Italian"
+  },
+  {
+    "id": "103",
+    "name": "Greek Salad",
+    "category": "Greek"
+  },
+  {
+    "id": "104",
+    "name": "Gyoza (Pan-Fried Dumplings)",
+    "category": "Japanese"
+  },
+  {
+    "id": "105",
+    "name": "Hawaiian Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "106",
+    "name": "Hot and Sour Soup",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "107",
+    "name": "Hummus with Pita Bread",
+    "category": "Middle Eastern"
+  },
+  {
+    "id": "108",
+    "name": "Iced Matcha Latte",
+    "category": "Beverage"
+  },
+  {
+    "id": "109",
+    "name": "Salmon and Egg Bagel",
+    "category": "Breakfast"
+  },
+  {
+    "id": "110",
+    "name": "Double Decker Burger",
+    "category": "Fast Food"
+  },
+  {
+    "id": "111",
+    "name": "Jalapeño Poppers",
+    "category": "Appetizer"
+  },
+  {
+    "id": "112",
+    "name": "Kimbap",
+    "category": "Korean"
+  },
+  {
+    "id": "113",
+    "name": "Japchae (Korean Glass Noodle Stir Fry)",
+    "category": "Korean"
+  },
+  {
+    "id": "114",
+    "name": "Kalbi (Korean BBQ Short Ribs)",
+    "category": "Korean"
+  },
+  {
+    "id": "115",
+    "name": "Key Lime Pie",
+    "category": "Dessert"
+  },
+  {
+    "id": "116",
+    "name": "Fried Chicken Bucket",
+    "category": "Fast Food"
+  },
+  {
+    "id": "117",
+    "name": "Kimchi Fried Rice",
+    "category": "Korean"
+  },
+  {
+    "id": "118",
+    "name": "Korean Fried Chicken",
+    "category": "Korean"
+  },
+  {
+    "id": "119",
+    "name": "Glazed Doughnuts",
+    "category": "Dessert"
+  },
+  {
+    "id": "120",
+    "name": "Kung Pao Chicken",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "121",
+    "name": "Lamb Gyro",
+    "category": "Greek"
+  },
+  {
+    "id": "122",
+    "name": "Lasagna Bolognese",
+    "category": "Italian"
+  },
+  {
+    "id": "123",
+    "name": "Potato Pizza",
+    "category": "Fast Food"
+  },
+  {
+    "id": "124",
+    "name": "Lo Mein",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "125",
+    "name": "Lobster Roll",
+    "category": "Seafood"
+  },
+  {
+    "id": "126",
+    "name": "Macaroni and Cheese",
+    "category": "American"
+  },
+  {
+    "id": "127",
+    "name": "Margherita Pizza",
+    "category": "Italian"
+  },
+  {
+    "id": "128",
+    "name": "Massaman Curry",
+    "category": "Thai"
+  },
+  {
+    "id": "129",
+    "name": "Crab Curry",
+    "category": "Thai"
+  },
+  {
+    "id": "130",
+    "name": "Oreo Milkshake",
+    "category": "Dessert"
+  },
+  {
+    "id": "131",
+    "name": "Meat Lover's Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "132",
+    "name": "Swedish Meatball",
+    "category": "Sandwich"
+  },
+  {
+    "id": "133",
+    "name": "Fig and Cheese Sandwich",
+    "category": "Sandwich"
+  },
+  {
+    "id": "134",
+    "name": "Monte Cristo Sandwich",
+    "category": "Sandwich"
+  },
+  {
+    "id": "135",
+    "name": "Mozzarella Sticks with Marinara",
+    "category": "Appetizer"
+  },
+  {
+    "id": "136",
+    "name": "Nachos Supreme",
+    "category": "Tex-Mex"
+  },
+  {
+    "id": "137",
+    "name": "New York Cheesecake",
+    "category": "Dessert"
+  },
+  {
+    "id": "138",
+    "name": "New York Style Pizza Slice",
+    "category": "Pizza"
+  },
+  {
+    "id": "139",
+    "name": "Onion Rings",
+    "category": "Side"
+  },
+  {
+    "id": "140",
+    "name": "Oysters with Lemon",
+    "category": "Appetizer"
+  },
+  {
+    "id": "141",
+    "name": "Pad See Ew",
+    "category": "Thai"
+  },
+  {
+    "id": "142",
+    "name": "Pad Thai",
+    "category": "Thai"
+  },
+  {
+    "id": "143",
+    "name": "Pan-Seared Salmon",
+    "category": "Seafood"
+  },
+  {
+    "id": "144",
+    "name": "Pan-Seared Scallops",
+    "category": "Seafood"
+  },
+  {
+    "id": "145",
+    "name": "Orange Chicken",
+    "category": "Chinese-American"
+  },
+  {
+    "id": "146",
+    "name": "Grilled Lamb Chops",
+    "category": "Mediterranean"
+  },
+  {
+    "id": "147",
+    "name": "Neapolitan Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "148",
+    "name": "Penne alla Vodka",
+    "category": "Italian"
+  },
+  {
+    "id": "149",
+    "name": "Pepperoni Pizza",
+    "category": "Italian"
+  },
+  {
+    "id": "150",
+    "name": "Philly Cheesesteak",
+    "category": "American"
+  },
+  {
+    "id": "151",
+    "name": "Chicken Tikka Pizza",
+    "category": "Pizza"
+  },
+  {
+    "id": "152",
+    "name": "Poke Bowl",
+    "category": "Hawaiian"
+  },
+  {
+    "id": "153",
+    "name": "Spicy Chicken Sandwich",
+    "category": "Fast Food"
+  },
+  {
+    "id": "154",
+    "name": "Potstickers (Pork Dumplings)",
+    "category": "Chinese"
+  },
+  {
+    "id": "155",
+    "name": "Pozole",
+    "category": "Mexican"
+  },
+  {
+    "id": "156",
+    "name": "Pulled Pork Sandwich",
+    "category": "BBQ"
+  },
+  {
+    "id": "157",
+    "name": "Bento Box",
+    "category": "Japanese"
+  },
+  {
+    "id": "158",
+    "name": "Red Velvet Cake",
+    "category": "Dessert"
+  },
+  {
+    "id": "159",
+    "name": "Reuben Sandwich",
+    "category": "Sandwich"
+  },
+  {
+    "id": "160",
+    "name": "Sausage and Chicken Gumbo",
+    "category": "Cajun"
+  },
+  {
+    "id": "161",
+    "name": "Seafood Boil",
+    "category": "Seafood"
+  },
+  {
+    "id": "162",
+    "name": "Blueberry Parfait",
+    "category": "Dessert"
+  },
+  {
+    "id": "163",
+    "name": "Blueberry Danish",
+    "category": "Dessert"
+  },
+  {
+    "id": "164",
+    "name": "Shoyu Ramen",
+    "category": "Japanese"
+  },
+  {
+    "id": "165",
+    "name": "Shrimp and Grits",
+    "category": "Southern"
+  },
+  {
+    "id": "166",
+    "name": "Shrimp Scampi",
+    "category": "Italian"
+  },
+  {
+    "id": "167",
+    "name": "Shrimp Tempura",
+    "category": "Japanese"
+  },
+  {
+    "id": "168",
+    "name": "Chicken Fajitas",
+    "category": "Tex-Mex"
+  },
+  {
+    "id": "169",
+    "name": "Salsa Hot Dog",
+    "category": "Mexican"
+  },
+  {
+    "id": "170",
+    "name": "Southern Fried Chicken",
+    "category": "American"
+  },
+  {
+    "id": "171",
+    "name": "Spaghetti and Meatballs",
+    "category": "Italian"
+  },
+  {
+    "id": "172",
+    "name": "Spaghetti Carbonara",
+    "category": "Italian"
+  },
+  {
+    "id": "173",
+    "name": "Spicy Miso Ramen",
+    "category": "Japanese"
+  },
+  {
+    "id": "174",
+    "name": "Spicy Tuna Roll",
+    "category": "Sushi"
+  },
+  {
+    "id": "175",
+    "name": "Spinach and Artichoke Dip",
+    "category": "Appetizer"
+  },
+  {
+    "id": "176",
+    "name": "Caramel Macchiato",
+    "category": "Coffee"
+  },
+  {
+    "id": "177",
+    "name": "Steak Frites",
+    "category": "French"
+  },
+  {
+    "id": "178",
+    "name": "Strawberry Banana Smoothie",
+    "category": "Beverage"
+  },
+  {
+    "id": "179",
+    "name": "Strawberry Shortcake",
+    "category": "Dessert"
+  },
+  {
+    "id": "180",
+    "name": "Caprese Panini",
+    "category": "Italian"
+  },
+  {
+    "id": "181",
+    "name": "Sweet Potato Fries",
+    "category": "Side"
+  },
+  {
+    "id": "182",
+    "name": "Taco Platter",
+    "category": "Fast Food"
+  },
+  {
+    "id": "183",
+    "name": "Taco Salad",
+    "category": "Tex-Mex"
+  },
+  {
+    "id": "184",
+    "name": "Tater Tots",
+    "category": "Side"
+  },
+  {
+    "id": "185",
+    "name": "Texas-Style BBQ Brisket",
+    "category": "BBQ"
+  },
+  {
+    "id": "186",
+    "name": "Thai Green Curry with Chicken",
+    "category": "Thai"
+  },
+  {
+    "id": "187",
+    "name": "Strawberry Cheesecake",
+    "category": "Dessert"
+  },
+  {
+    "id": "188",
+    "name": "Tiramisu",
+    "category": "Dessert"
+  },
+  {
+    "id": "189",
+    "name": "Tom Yum Soup",
+    "category": "Thai"
+  },
+  {
+    "id": "190",
+    "name": "Grilled Cheese",
+    "category": "American"
+  },
+  {
+    "id": "191",
+    "name": "Tonkotsu Ramen",
+    "category": "Japanese"
+  },
+  {
+    "id": "192",
+    "name": "Tres Leches Cake",
+    "category": "Dessert"
+  },
+  {
+    "id": "193",
+    "name": "Tuna Melt Sandwich",
+    "category": "Sandwich"
+  },
+  {
+    "id": "194",
+    "name": "Udon Noodle Soup",
+    "category": "Japanese"
+  },
+  {
+    "id": "195",
+    "name": "Vegetable Samosas",
+    "category": "Indian"
+  },
+  {
+    "id": "196",
+    "name": "Vietnamese Fresh Spring Rolls (Gỏi cuốn)",
+    "category": "Vietnamese"
+  },
+  {
+    "id": "197",
+    "name": "Waldorf Salad",
+    "category": "Salad"
+  },
+  {
+    "id": "198",
+    "name": "Instant Ramen Noodle",
+    "category": "Fast Food"
+  },
+  {
+    "id": "199",
+    "name": "Breakfast Platter",
+    "category": "Breakfast"
+  },
+  {
+    "id": "200",
+    "name": "Roasted Chicken Leg Quarters",
+    "category": "Southern"
+  },
+  {
+    "id": "201",
+    "name": "Chocolate Fudge Brownie",
+    "category": "Dessert"
+  },
+  {
+    "id": "202",
+    "name": "Loaded Fries",
+    "category": "Appetizer"
+  }
+]
